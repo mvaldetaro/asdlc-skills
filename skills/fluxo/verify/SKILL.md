@@ -44,6 +44,7 @@ Grave a evidência em `<wiki>/evidencias/<assunto>/validacoes-AAAA-MM-DD.md` (e,
 - o resultado por critério de aceite
 - o que ficou **não verificado**, com o motivo
 - os artefatos brutos: saídas de comandos, capturas de tela, respostas HTTP, logs (segredos ocultos)
+- não nomear pastas com palavras que façam parte da estrutura da wiki, por exemplo "operacoes", pois já existe /operacoes/
 
 `<wiki>/evidencias/` é a camada de provas datadas da wiki: crie arquivos novos; nunca edite nem apague os antigos. Uma verificação nova é um arquivo novo. Isso mantém cada prova fiel à versão que ela descreve.
 
