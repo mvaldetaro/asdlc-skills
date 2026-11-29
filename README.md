@@ -65,24 +65,7 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 
 Regra herdada do Matt: uma skill que só o usuário invoca pode chamar skills de disciplina, mas nunca outra skill que só o usuário invoca. Por isso `/verify` e `/code-review` são chamáveis também pelo agente: é o que permite ao `/implement` rodá-las.
 
-## Nomes: do original para cá
-
-| Original | Aqui | Motivo |
-|---|---|---|
-| grilling | `sabatina` | diz o que faz |
-| grill-with-docs | `/discovery` | fase do SDLC |
-| to-spec | `/plan` | fase do SDLC |
-| to-tickets | `/to-tasks` | tarefas, não "tickets" |
-| domain-modeling | `modelagem-de-dominio` | tradução direta |
-| codebase-design | `design-de-modulos` | trata de módulos profundos |
-| diagnosing-bugs | `diagnostico-de-bugs` | tradução direta |
-| prototype | `prototipo` | tradução direta |
-| triage | `triagem` | tradução direta |
-| improve-codebase-architecture | `melhoria-de-arquitetura` | tradução direta |
-| handoff | `passagem-de-contexto` | diz o que faz |
-| writing-for-agents | `escrita-para-agentes` | tradução direta |
-| frontend-ui-engineering | `frontend` | nome curto |
-| ask-matt | `/asdlc-help` | roteador do pacote |
+## Sobre traduções das referências e termos técnicos
 
 Termos técnicos consagrados foram mantidos de propósito: **seam** (ponto onde o comportamento pode ser trocado ou testado, de Michael Feathers), **tracer bullet** (d'O Programador Pragmático) e **ADR** (*Architecture Decision Record*, registro de decisão de arquitetura: um documento curto que diz o que foi decidido e por quê, numerado em `decisoes/`).
 
