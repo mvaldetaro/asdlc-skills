@@ -5,7 +5,7 @@
 ## Instalação
 
 ```bash
-npx skills@latest add <org>/asdlc-skills
+npx skills@latest add mvaldetaro/asdlc-skills
 ```
 
 Depois, uma vez por repositório, rode `/setup-asdlc-skills`. Ele pergunta o issue tracker (GitHub por padrão), as labels de triagem, onde fica a wiki e os comandos de qualidade, e grava a configuração em `docs/agents/` e em um bloco `## Skills de agentes` no seu `CLAUDE.md` ou `AGENTS.md`. Se o repositório já tem uma wiki, as convenções dela são respeitadas onde não conflitam com as do pacote (frontmatter, ADRs numerados e `LOG.md`), e qualquer migração é proposta em lote revisável por diff. Ao final, ele oferece criar o `CODING_STANDARDS.md` com `/setup-code-standards` (opcional).
