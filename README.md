@@ -2,13 +2,15 @@
 
 **ASDLC** (*Agentic Software Development Life Cycle*, ciclo de vida de desenvolvimento de software com agentes): skills de agentes para um ciclo ágil e iterativo, em português do Brasil. Pequenas, componíveis e adaptáveis, derivadas de [mattpocock/skills](https://github.com/mattpocock/skills) e [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), com a documentação mantida como uma **wiki viva** no padrão [LLM-wiki de Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
-## Instalação
+## Instalação interativa
 
 ```bash
 npx skills@latest add mvaldetaro/asdlc-skills
 ```
 
 Depois, uma vez por repositório, rode `/setup-asdlc-skills`. Ele pergunta o issue tracker (GitHub por padrão), as labels de triagem, onde fica a wiki e os comandos de qualidade, e grava a configuração em `docs/agents/` e em um bloco `## Skills de agentes` no seu `CLAUDE.md` ou `AGENTS.md`. Se o repositório já tem uma wiki, as convenções dela são respeitadas onde não conflitam com as do pacote (frontmatter, ADRs numerados e `LOG.md`), e qualquer migração é proposta em lote revisável por diff. Ao final, ele oferece criar o `CODING_STANDARDS.md` com `/setup-code-standards` (opcional).
+
+Mais detalhes em: [INSTALLATION.md](./INSTALLATION.md)
 
 ## Fluxo
 
