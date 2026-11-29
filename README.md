@@ -27,43 +27,43 @@ O `/implement` **já executa** `tdd`, `/verify` e `/code-review` (e `frontend` q
 
 ### Skills de fluxo
 
-| Skill | O que faz | Origem |
-|---|---|---|
-| `/setup-asdlc-skills` | Configura tracker, labels, wiki e qualidade (uma vez por repo) | setup-matt-pocock-skills |
-| `/setup-code-standards` | Cria o `CODING_STANDARDS.md` inicial, só com juízos (opcional) | ideia própria + retro |
-| `/discovery` | Sabatina implacável; afia o plano e escreve glossário e decisões na hora | grill-with-docs |
-| `/plan` | Sintetiza a conversa em uma spec e publica no tracker | to-spec + spec-driven-development |
-| `/to-tasks` | Quebra em tarefas tracer-bullet com bloqueios, como issues do GitHub | to-tickets + planning-and-task-breakdown |
-| `/implement` | Fatias verticais com TDD; fecha com `/verify` e `/code-review` | implement + incremental-implementation |
-| `/verify` | Prova na coisa real; guarda a evidência em `evidencias/` | test-driven-development (Prove-It) |
-| `/code-review` | Dois eixos em sub-agentes paralelos: Padrões e Spec | code-review (Matt) + code-review-and-quality |
-| `/ship` | Definition of Done, rollout, rollback, corpo do PR | shipping-and-launch + pr |
-| `/wiki` | Ingest, consulta e lint da wiki | gist llm-wiki |
-| `/retro` | Retrospectiva: melhorias no ambiente do agente (orientação, verificações automáticas, padrões de código) | retro |
+| Skill | O que faz |
+|---|---|
+| `/setup-asdlc-skills` | Configura tracker, labels, wiki e qualidade (uma vez por repo) |
+| `/setup-code-standards` | Cria o `CODING_STANDARDS.md` inicial, só com juízos (opcional) |
+| `/discovery` | Sabatina implacável; afia o plano e escreve glossário e decisões na hora |
+| `/plan` | Sintetiza a conversa em uma spec e publica no tracker |
+| `/to-tasks` | Quebra em tarefas tracer-bullet com bloqueios, como issues do GitHub |
+| `/implement` | Fatias verticais com TDD; fecha com `/verify` e `/code-review` |
+| `/verify` | Prova na coisa real; guarda a evidência em `evidencias/` |
+| `/code-review` | Dois eixos em sub-agentes paralelos: Padrões e Spec |
+| `/ship` | Definition of Done, rollout, rollback, corpo do PR |
+| `/wiki` | Ingest, consulta e lint da wiki |
+| `/retro` | Retrospectiva: melhorias no ambiente do agente (orientação, verificações automáticas, padrões de código) |
 
 ### Fora do fluxo principal
 
-| Skill | O que faz | Origem |
-|---|---|---|
-| `/triagem` | Triagem de issues que chegam brutas (bugs e pedidos que você não criou) | triage |
-| `/melhoria-de-arquitetura` | Oportunidades de aprofundamento de módulos, em relatório HTML | improve-codebase-architecture |
-| `/asdlc-help` | Roteador: qual skill uso agora? | ask-matt |
+| Skill | O que faz |
+|---|---|
+| `/triagem` | Triagem de issues que chegam brutas (bugs e pedidos que você não criou) |
+| `/melhoria-de-arquitetura` | Oportunidades de aprofundamento de módulos, em relatório HTML |
+| `/asdlc-help` | Roteador: qual skill uso agora? |
 
 ### Disciplinas
 
 Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando preciso.
 
-| Skill | O que faz | Origem |
-|---|---|---|
-| `sabatina` | Entrevista implacável sobre um plano, rodada a rodada | grilling |
-| `modelagem-de-dominio` | Afina o vocabulário do domínio, escreve `GLOSSARY.md` e ADRs | domain-modeling |
-| `tdd` | Ciclo vermelho → verde nos seams combinados | tdd + test-driven-development |
-| `frontend` | Interfaces acessíveis, responsivas e fiéis ao design system | frontend-ui-engineering |
-| `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) | prototype |
-| `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese | diagnosing-bugs |
-| `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador | codebase-design |
-| `passagem-de-contexto` | Documento para outro agente continuar o trabalho | handoff |
-| `escrita-para-agentes` | Como escrever skills, `AGENTS.md` e `CLAUDE.md` | writing-for-agents |
+| Skill | O que faz |
+|---|---|
+| `sabatina` | Entrevista implacável sobre um plano, rodada a rodada |
+| `modelagem-de-dominio` | Afina o vocabulário do domínio, escreve `GLOSSARY.md` e ADRs |
+| `tdd` | Ciclo vermelho → verde nos seams combinados |
+| `frontend` | Interfaces acessíveis, responsivas e fiéis ao design system |
+| `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) |
+| `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
+| `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
+| `passagem-de-contexto` | Documento para outro agente continuar o trabalho |
+| `escrita-para-agentes` | Como escrever skills, `AGENTS.md` e `CLAUDE.md` |
 
 Regra herdada do Matt: uma skill que só o usuário invoca pode chamar skills de disciplina, mas nunca outra skill que só o usuário invoca. Por isso `/verify` e `/code-review` são chamáveis também pelo agente: é o que permite ao `/implement` rodá-las.
 
