@@ -1,0 +1,5 @@
+interface:
+  display_name: "ASDLC Help"
+  short_description: "Encontre a skill ou o fluxo adequado."
+policy:
+  allow_implicit_invocation: false

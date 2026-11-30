@@ -1,0 +1,5 @@
+interface:
+  display_name: "Melhoria de arquitetura"
+  short_description: "Encontre oportunidades para aprofundar módulos."
+policy:
+  allow_implicit_invocation: false

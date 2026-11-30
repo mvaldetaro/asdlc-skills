@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handoff"
+  short_description: "Prepare uma passagem de contexto para outra sessão."
+policy:
+  allow_implicit_invocation: false

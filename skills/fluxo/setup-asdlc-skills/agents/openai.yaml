@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup ASDLC Skills"
+  short_description: "Configure tracker, wiki e qualidade do projeto."
+policy:
+  allow_implicit_invocation: false

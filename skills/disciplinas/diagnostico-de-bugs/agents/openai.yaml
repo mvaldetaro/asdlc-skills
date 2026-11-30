@@ -1,0 +1,3 @@
+interface:
+  display_name: "Diagnóstico de bugs"
+  short_description: "Investigue bugs e regressões com um laço de feedback."

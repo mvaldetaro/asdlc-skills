@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plan"
+  short_description: "Transforme a conversa atual em uma spec."
+policy:
+  allow_implicit_invocation: false

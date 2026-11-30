@@ -1,0 +1,3 @@
+interface:
+  display_name: "Verify"
+  short_description: "Prove o funcionamento na coisa real e guarde evidências."

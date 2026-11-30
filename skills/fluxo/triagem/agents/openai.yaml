@@ -1,0 +1,5 @@
+interface:
+  display_name: "Triagem"
+  short_description: "Classifique issues e deixe-as prontas para agente."
+policy:
+  allow_implicit_invocation: false

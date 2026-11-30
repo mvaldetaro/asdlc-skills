@@ -1,0 +1,5 @@
+interface:
+  display_name: "To tasks"
+  short_description: "Quebre um plano em tarefas tracer-bullet."
+policy:
+  allow_implicit_invocation: false

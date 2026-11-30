@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wiki"
+  short_description: "Atualize, consulte ou valide a wiki do projeto."
+policy:
+  allow_implicit_invocation: false

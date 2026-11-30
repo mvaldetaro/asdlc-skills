@@ -1,0 +1,5 @@
+interface:
+  display_name: "Discovery"
+  short_description: "Afie um plano com sabatina, glossário e ADRs."
+policy:
+  allow_implicit_invocation: false

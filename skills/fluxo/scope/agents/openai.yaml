@@ -1,0 +1,5 @@
+interface:
+  display_name: "Scope"
+  short_description: "Divida um pedido amplo em recortes para discovery."
+policy:
+  allow_implicit_invocation: false

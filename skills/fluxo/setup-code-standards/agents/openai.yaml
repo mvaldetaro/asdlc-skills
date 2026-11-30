@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup code standards"
+  short_description: "Crie os padrões de código iniciais do projeto."
+policy:
+  allow_implicit_invocation: false

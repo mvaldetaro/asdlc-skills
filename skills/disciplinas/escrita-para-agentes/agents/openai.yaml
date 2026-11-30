@@ -1,0 +1,3 @@
+interface:
+  display_name: "Escrita para agentes"
+  short_description: "Escreva skills e instruções claras para agentes."

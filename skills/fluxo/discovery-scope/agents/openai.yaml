@@ -1,0 +1,5 @@
+interface:
+  display_name: "Discovery por escopo"
+  short_description: "Conduza discovery para um recorte selecionado."
+policy:
+  allow_implicit_invocation: false
