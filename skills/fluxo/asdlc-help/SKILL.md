@@ -22,7 +22,7 @@ Um **fluxo** é um caminho pelas skills. A maior parte do trabalho viaja por um 
 ```
 
 1. **`/discovery`**: sabatina para afiar a ideia, deixando glossário e decisões escritos na wiki. Comece aqui sempre que trabalhar dentro de um repositório.
-2. **Desvio: dá para resolver toda dúvida conversando?** Se uma pergunta precisa de resposta executável (estado, lógica de negócio, uma UI que precisa ser vista), faça um desvio pelo **`prototipo`**, ligado por **`passagem-de-contexto`** nos dois sentidos.
+2. **Desvio: dá para resolver toda dúvida conversando?** Se uma pergunta precisa de resposta executável (estado, lógica de negócio, uma UI que precisa ser vista), faça um desvio pelo **`prototipo`**, ligado por **`handoff`** nos dois sentidos.
 3. **Ramo: é uma construção de várias sessões?**
    - **Sim** → **`/plan`** (transforma a conversa em spec) e depois **`/to-tasks`** (quebra em tarefas tracer-bullet com arestas de bloqueio, como issues). Trabalhe cada tarefa com **`/implement`**, limpando o contexto entre elas.
    - **Não** → **`/implement`** direto, na mesma janela de contexto.
@@ -35,7 +35,7 @@ Um **fluxo** é um caminho pelas skills. A maior parte do trabalho viaja por um 
 
 Mantenha os passos 1 a 3 em **uma janela de contexto ininterrupta** (não compacte nem limpe até depois de `/to-tasks`) para a sabatina, a spec e as tarefas se construírem sobre o mesmo raciocínio. Cada `/implement` começa então do zero, trabalhando a partir da tarefa. Rode `/retro` na sessão sobre a qual ela olha, antes de limpar; depois de limpar, aponte-a para o log daquela sessão.
 
-Nas **fronteiras de fase**, escolha entre: continuar (não custa nada), limpar o contexto (quando nada ali importa ao que vem), `passagem-de-contexto` (só para nova ferramenta, novo diretório, colega ou tarefa lateral no meio da fase), sub-agente (tarefa bem delimitada que devolve um relatório) ou compactar (o padrão, ao pé da árvore).
+Nas **fronteiras de fase**, escolha entre: continuar (não custa nada), limpar o contexto (quando nada ali importa ao que vem), `handoff` (só para nova ferramenta, novo diretório, colega ou tarefa lateral no meio da fase), sub-agente (tarefa bem delimitada que devolve um relatório) ou compactar (o padrão, ao pé da árvore).
 
 ## Portas de entrada
 

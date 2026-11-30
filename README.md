@@ -64,7 +64,7 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 | `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) |
 | `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
 | `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
-| `passagem-de-contexto` | Documento para outro agente continuar o trabalho |
+| `handoff` | Documento para outro agente continuar o trabalho |
 | `escrita-para-agentes` | Como escrever skills, `AGENTS.md` e `CLAUDE.md` |
 
 Regra herdada do Matt: uma skill que só o usuário invoca pode chamar skills de disciplina, mas nunca outra skill que só o usuário invoca. Por isso `/verify` e `/code-review` são chamáveis também pelo agente: é o que permite ao `/implement` rodá-las.

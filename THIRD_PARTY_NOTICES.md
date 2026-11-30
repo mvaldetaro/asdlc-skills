@@ -12,7 +12,7 @@ Derivados aqui (nomes atuais, entre parênteses os originais): `sabatina` (grill
 (domain-modeling, com os formatos de GLOSSARY e de decisão), `discovery` (grill-with-docs), `plan` (to-spec),
 `to-tasks` (to-tickets), `implement`, `tdd`, `code-review`, `prototipo` (prototype), `diagnostico-de-bugs`
 (diagnosing-bugs), `design-de-modulos` (codebase-design), `retro`, `triagem` (triage), `melhoria-de-arquitetura`
-(improve-codebase-architecture), `passagem-de-contexto` (handoff), `escrita-para-agentes` (writing-for-agents),
+(improve-codebase-architecture), `handoff`, `escrita-para-agentes` (writing-for-agents),
 `setup-asdlc-skills` (setup-matt-pocock-skills), o roteador `asdlc-help` (ideia do ask-matt) e o modelo de corpo de PR em
 `ship` (que por sua vez credita "show-me", de Dex Horthy / Humanlayer).
 

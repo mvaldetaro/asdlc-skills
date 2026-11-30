@@ -1,5 +1,5 @@
 ---
-name: passagem-de-contexto
+name: handoff
 description: Compacta a conversa atual em um documento de passagem de contexto para outro agente continuar o trabalho. Use ao trocar de ferramenta, de diretório, ao passar o trabalho a um colega ou ao dividir uma tarefa lateral no meio de uma fase.
 argument-hint: "Para que a próxima sessão será usada?"
 disable-model-invocation: true

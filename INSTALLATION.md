@@ -87,7 +87,7 @@ npx skills add mvaldetaro/asdlc-skills -a claude-code \
   --skill design-de-modulos --skill diagnostico-de-bugs
 ```
 
-Acrescente conforme precisar: `frontend` (trabalho com interface), `triagem`, `melhoria-de-arquitetura`, `retro`, `setup-code-standards`, `prototipo`, `passagem-de-contexto`, `escrita-para-agentes` e `asdlc-help`.
+Acrescente conforme precisar: `frontend` (trabalho com interface), `triagem`, `melhoria-de-arquitetura`, `retro`, `setup-code-standards`, `prototipo`, `handoff`, `escrita-para-agentes` e `asdlc-help`.
 
 ## Fontes alternativas
 
