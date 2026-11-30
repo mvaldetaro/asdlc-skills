@@ -25,6 +25,12 @@ Derivados aqui: partes de `plan` (spec-driven-development), `to-tasks`
 `verify` (test-driven-development, Prove-It), `frontend` (frontend-ui-engineering e accessibility-checklist), `code-review` (code-review-and-quality),
 `ship` (shipping-and-launch) e a Definition of Done (`setup-asdlc-skills/modelos/qualidade.md`).
 
+## humanlayer/skills
+
+Copyright (c) 2026 HumanLayer — https://github.com/humanlayer/skills
+
+Derivado aqui: `explicacao-visual` (`show-me`).
+
 ## karpathy/llm-wiki (gist)
 
 Andrej Karpathy — https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f

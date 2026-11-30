@@ -2,7 +2,7 @@
 name: ship
 description: "Prepara e executa a entrega com segurança: confere a Definition of Done, o checklist de pré-lançamento, plano de rollback e monitoramento, e escreve o corpo do PR."
 disable-model-invocation: true
-origem: addyosmani/agent-skills (shipping-and-launch) e mattpocock/skills (pr, que credita show-me de Dex Horthy / Humanlayer), MIT. Traduzido e combinado.
+origem: addyosmani/agent-skills (shipping-and-launch),  mattpocock/skills (pr), humanlayer/skills (show-me), MIT. Traduzido e combinado.
 ---
 
 # Entregar
@@ -65,7 +65,28 @@ Use este modelo. Pule preâmbulos e mantenha a prosa curta. Use a linguagem do u
 <opcional: possíveis ramificações do merge>
 ```
 
-**Resumo**: escolha a menor visão que deixa o ponto principal claro: pseudocódigo para lógica, árvore de chamadas para fluxo de execução, árvore de componentes para UI, árvore de arquivos rasa para refatoração ampla, Mermaid para interação entre componentes, `diff` quando o ponto é o que muda e o formato ao redor já existe. Use uma ou várias; é improvável usar todas.
+**Resumo**: comece pela menor visão Markdown que deixa o ponto principal claro. Ponha-a imediatamente junto da frase que explica seu significado; o revisor não deve precisar inferir o que cada elemento quer dizer. Escolha: pseudocódigo para lógica, árvore de chamadas para fluxo de execução, árvore de componentes para UI, árvore de arquivos rasa para refatoração ampla, Mermaid para interação entre componentes, `diff` quando o ponto é o que muda e o formato ao redor já existe. Use uma ou várias; é improvável usar todas.
+
+Use o bloco inteiro, em vez de um recorte, quando a ordem, a responsabilidade ou a fronteira entre módulos for importante para revisar. Toda visualização deve refletir apenas arquivos, chamadas e comportamentos confirmados no diff; não é decoração nem uma proposta diferente da mudança entregue.
+
+```mermaid
+sequenceDiagram
+    participant Cliente
+    participant API
+    participant Fila
+    Cliente->>API: cria pedido
+    API->>Fila: publica evento
+    Fila-->>API: confirma publicação
+```
+
+```diff
+ src/pedidos/
+ ├── criar.ts
++├── publicar-evento.ts  # isola a publicação após persistir
+ └── criar.test.ts
+```
+
+Para entender uma mudança especialmente densa antes da revisão, o humano pode usar `/explicacao-visual`; o PR ainda precisa conter uma visão curta, renderizável no GitHub.
 
 **Evidência**: prova concreta de que a mudança funciona, em antes e depois. Capturas de tela são a melhor para mudança visual; evidência de execução (saída de testes, console) é a seguinte: mostre o teste exato que agora falha e passa.
 

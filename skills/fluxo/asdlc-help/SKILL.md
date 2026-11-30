@@ -59,5 +59,6 @@ Duas referências invocadas pelo modelo que rodam _por baixo_ das outras, cada u
 - **`/setup-asdlc-skills`**: uma vez por repositório.
 - **`/setup-code-standards`**: cria o `CODING_STANDARDS.md` inicial, lido na revisão (opcional, depois do setup).
 - **`frontend`**: construção de interfaces acessíveis e responsivas; o `/implement` a chama quando o trabalho toca UI.
+- **`/explicacao-visual`**: explica um fluxo, diff, arquitetura ou alternativa difícil em um HTML visual; use antes de uma revisão humana quando Markdown não bastar.
 - **`sabatina`**: a entrevista implacável avulsa, sem rastro em docs (o `/discovery` é a versão que deixa rastro).
 - **`escrita-para-agentes`**: ao criar ou editar skills, `AGENTS.md` ou `CLAUDE.md`.
