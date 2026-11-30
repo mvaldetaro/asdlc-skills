@@ -1,3 +1,5 @@
 interface:
   display_name: "Explicação visual"
-  short_description: "Explique tópicos difíceis com diagramas em HTML."
+  short_description: "Explique um tópico visualmente com diagramas, esboços e HTML."
+policy:
+  allow_implicit_invocation: false

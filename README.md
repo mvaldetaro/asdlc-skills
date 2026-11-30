@@ -64,7 +64,7 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 | `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) |
 | `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
 | `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
-| `/explicacao-visual` | Explica um tópico difícil em HTML com diagramas e comparações |
+| `/explicacao-visual` | Explica um tópico visualmente com diagramas, esboços de código e HTML |
 | `handoff` | Documento para outro agente continuar o trabalho |
 | `escrita-para-agentes` | Como escrever skills, `AGENTS.md` e `CLAUDE.md` |
 
