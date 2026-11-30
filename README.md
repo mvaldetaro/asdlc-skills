@@ -1,6 +1,6 @@
 # asdlc-skills
 
-**ASDLC** (*Agentic Software Development Life Cycle*, ciclo de vida de desenvolvimento de software com agentes): skills de agentes para um ciclo ágil e iterativo, em português do Brasil. Pequenas, componíveis e adaptáveis, derivadas de [mattpocock/skills](https://github.com/mattpocock/skills) e [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), com a documentação mantida como uma **wiki viva** no padrão [LLM-wiki de Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
+**ASDLC** (*Agentic Software Development Life Cycle*, ciclo de vida de desenvolvimento de software com agentes): skills de agentes para um ciclo ágil e iterativo, em português do Brasil. Pequenas, componíveis e adaptáveis, algumas derivadas de [mattpocock/skills](https://github.com/mattpocock/skills) e [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), com a documentação mantida como uma **wiki viva** no padrão [LLM-wiki de Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
 ## Instalação interativa
 
