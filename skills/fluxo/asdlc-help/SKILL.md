@@ -39,6 +39,7 @@ Nas **fronteiras de fase**, escolha entre: continuar (não custa nada), limpar o
 
 ## Portas de entrada
 
+- **Pedido grande ou nebuloso antes da sabatina** → **`/scope`**. Avalia se vale dividir o pedido e pode guardar um mapa temporário; escolha depois um recorte com **`/discovery-scope`**, que conduz a discovery só para ele.
 - **Bugs e pedidos se acumulando** → **`/triagem`**. Move issues pelos papéis de triagem e produz issues prontas para agente, que o `/implement` pega depois. Só para issues que você não criou; as de `/to-tasks` já nascem prontas.
 - **Algo quebrou** → **`diagnostico-de-bugs`**. Para os difíceis: recusa-se a teorizar antes de ter um laço de feedback apertado (um comando que já fica vermelho neste bug), depois corrige com teste de regressão. Terminada a correção, rode `/retro` na mesma sessão para perguntar o que teria evitado o bug; quando o achado é a falta de um bom seam, o trabalho é de `/melhoria-de-arquitetura`.
 

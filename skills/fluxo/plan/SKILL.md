@@ -7,6 +7,8 @@ origem: mattpocock/skills (to-spec) e addyosmani/agent-skills (spec-driven-devel
 
 Esta skill pega o contexto da conversa atual e o seu entendimento do código e produz uma spec. **NÃO** entreviste o usuário; apenas sintetize o que você já sabe. Se faltar entendimento, o caminho é voltar a `/discovery`.
 
+Quando o usuário passar um mapa de escopos temporário e um ID (gerado por `/scope` e escolhido em `/discovery-scope`), leia o recorte correspondente e mantenha a spec dentro de seu limite.
+
 O issue tracker e o vocabulário de labels devem ter sido informados a você (`docs/agents/issue-tracker.md`). Se não, diga ao usuário para rodar `/setup-asdlc-skills`.
 
 ## Processo
@@ -22,6 +24,8 @@ O issue tracker e o vocabulário de labels devem ter sido informados a você (`d
 5. Escreva a spec usando o modelo abaixo e publique-a no issue tracker do projeto. Aplique a label `ready-for-agent`; não é necessária triagem adicional.
 
 6. **Se o pedido agrupa várias capacidades testáveis de forma independente** (por exemplo identidade, faturamento, notificações, relatórios), não escreva uma spec gigante. Proponha antes um **mapa de capacidades** pequeno e revisável (módulos com id estável em kebab-case, o que cada um faz, de quem depende, ordem de construção, sem ciclos) e espere aprovação. Depois escreva uma spec por módulo, em ordem de dependência.
+
+7. Se esta spec veio de `.scratch/escopos/<slug>.md`, depois de publicá-la altere apenas o status daquele ID para `planejado`. Se todos estiverem `planejado`, remova o mapa temporário; ele já foi absorvido pelas specs. Caso contrário, informe quais IDs ainda estão pendentes ou em discovery.
 
 <modelo-de-spec>
 
