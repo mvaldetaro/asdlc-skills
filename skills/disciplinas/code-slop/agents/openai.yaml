@@ -1,0 +1,5 @@
+interface:
+  display_name: "Remove code slop"
+  short_description: "Remove code slop de IA e formate o código."
+policy:
+  allow_implicit_invocation: false
