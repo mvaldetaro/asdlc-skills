@@ -64,6 +64,8 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 | `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) |
 | `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
 | `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
+| `/how` | Explica como um subsistema funciona, fluxo de execução e onde cada peça deve morar |
+| `/why` | Investiga por que algo funciona assim a partir de commits, PRs e decisões |
 | `code-slop` | Remove code slop gerado por IA e alinha ao estilo do repositório |
 | `/no-comments` | Audita comentários no diff, elimina contornos e propõe codificar restrições |
 | `/explicacao-visual` | Explica um tópico visualmente com diagramas, esboços de código e HTML |

@@ -59,6 +59,8 @@ Duas referências invocadas pelo modelo que rodam _por baixo_ das outras, cada u
 - **`/setup-asdlc-skills`**: uma vez por repositório.
 - **`/setup-code-standards`**: cria o `CODING_STANDARDS.md` inicial, lido na revisão (opcional, depois do setup).
 - **`frontend`**: construção de interfaces acessíveis e responsivas; o `/implement` a chama quando o trabalho toca UI.
+- **`/how`**: explica como um subsistema funciona, o fluxo em tempo de execução e onde uma mudança deve morar na arquitetura.
+- **`/why`**: investiga por que algo é como é (decisões, trade-offs, regressões) a partir de commits, PRs e registros, com citações.
 - **`code-slop`**: remove code slop gerado por IA nas alterações da branch e alinha o código ao estilo do repositório.
 - **`/no-comments`**: audita comentários no diff com um sub-agente, elimina contornos pela causa raiz e propõe codificar restrições reais em tipos, testes ou lint.
 - **`/explicacao-visual`**: explica o tópico atual visualmente com diagramas concisos, esboços de código e, quando denso demais para Mermaid ou visual de UI, um HTML focado.

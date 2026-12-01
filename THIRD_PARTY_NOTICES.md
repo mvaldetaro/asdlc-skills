@@ -41,7 +41,7 @@ Derivado aqui: `code-slop` (`deslop`).
 
 Copyright (c) 2026 Lauren Tan — https://github.com/cursor/plugins/tree/main/pstack
 
-Derivado aqui: `no-comments` (`no-comments` e `comment-sicko`).
+Derivado aqui: `no-comments` (`no-comments` e `comment-sicko`), `how` e `why`.
 
 ## karpathy/llm-wiki (gist)
 

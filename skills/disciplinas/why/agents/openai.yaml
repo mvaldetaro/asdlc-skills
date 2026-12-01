@@ -1,0 +1,5 @@
+interface:
+  display_name: "Why"
+  short_description: "Investigue decisões e histórico a partir de commits, PRs e registros."
+policy:
+  allow_implicit_invocation: false

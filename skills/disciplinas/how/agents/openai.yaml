@@ -1,0 +1,5 @@
+interface:
+  display_name: "How"
+  short_description: "Explique como um subsistema funciona e onde cada peça deve morar."
+policy:
+  allow_implicit_invocation: false
