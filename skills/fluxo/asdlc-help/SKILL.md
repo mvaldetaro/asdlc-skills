@@ -59,6 +59,7 @@ Duas referências invocadas pelo modelo que rodam _por baixo_ das outras, cada u
 - **`/setup-asdlc-skills`**: uma vez por repositório.
 - **`/setup-code-standards`**: cria o `CODING_STANDARDS.md` inicial, lido na revisão (opcional, depois do setup).
 - **`frontend`**: construção de interfaces acessíveis e responsivas; o `/implement` a chama quando o trabalho toca UI.
+- **`code-slop`**: remove code slop gerado por IA nas alterações da branch e alinha o código ao estilo do repositório.
 - **`/explicacao-visual`**: explica o tópico atual visualmente com diagramas concisos, esboços de código e, quando denso demais para Mermaid ou visual de UI, um HTML focado.
 - **`sabatina`**: a entrevista implacável avulsa, sem rastro em docs (o `/discovery` é a versão que deixa rastro).
 - **`escrita-para-agentes`**: ao criar ou editar skills, `AGENTS.md` ou `CLAUDE.md`.

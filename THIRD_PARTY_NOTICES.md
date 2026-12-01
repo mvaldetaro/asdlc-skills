@@ -31,6 +31,12 @@ Copyright (c) 2026 HumanLayer — https://github.com/humanlayer/skills
 
 Derivado aqui: `explicacao-visual` (`show-me`).
 
+## cursor/plugins (`cursor-team-kit`)
+
+Copyright (c) 2026 Cursor — https://github.com/cursor/plugins/tree/main/cursor-team-kit
+
+Derivado aqui: `code-slop` (`deslop`).
+
 ## karpathy/llm-wiki (gist)
 
 Andrej Karpathy — https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
