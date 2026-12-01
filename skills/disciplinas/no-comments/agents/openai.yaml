@@ -1,0 +1,5 @@
+interface:
+  display_name: "No comments"
+  short_description: "Audite comentários no diff, remova contornos e codifique restrições."
+policy:
+  allow_implicit_invocation: false

@@ -65,6 +65,7 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 | `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
 | `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
 | `code-slop` | Remove code slop gerado por IA e alinha ao estilo do repositório |
+| `/no-comments` | Audita comentários no diff, elimina contornos e propõe codificar restrições |
 | `/explicacao-visual` | Explica um tópico visualmente com diagramas, esboços de código e HTML |
 | `handoff` | Documento para outro agente continuar o trabalho |
 | `escrita-para-agentes` | Como escrever skills, `AGENTS.md` e `CLAUDE.md` |
@@ -199,4 +200,4 @@ Cuidados:
 
 ## Licença
 
-MIT. Veja [LICENSE](LICENSE) e [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para as atribuições obrigatórias de Matt Pocock, Addy Osmani, Dex Horthy e Cursor.
+MIT. Veja [LICENSE](LICENSE) e [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para as atribuições obrigatórias de Matt Pocock, Addy Osmani, Dex Horthy, Cursor e Lauren Tan.

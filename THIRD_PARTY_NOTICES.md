@@ -37,6 +37,12 @@ Copyright (c) 2026 Cursor — https://github.com/cursor/plugins/tree/main/cursor
 
 Derivado aqui: `code-slop` (`deslop`).
 
+## cursor/plugins (`pstack`)
+
+Copyright (c) 2026 Lauren Tan — https://github.com/cursor/plugins/tree/main/pstack
+
+Derivado aqui: `no-comments` (`no-comments` e `comment-sicko`).
+
 ## karpathy/llm-wiki (gist)
 
 Andrej Karpathy — https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
