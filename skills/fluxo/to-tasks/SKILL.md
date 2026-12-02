@@ -40,6 +40,12 @@ Quebre o trabalho em tarefas **tracer bullet**.
 
 Dê a cada tarefa suas **arestas de bloqueio**: as outras tarefas que precisam terminar antes que ela comece. Uma tarefa sem bloqueadoras pode começar imediatamente.
 
+Para cada tarefa, registre também:
+
+- **Áreas tocadas**: as camadas ou módulos que a tarefa altera, no vocabulário do glossário (por exemplo, "rota de status da API, painel de status do portal, testes da rota"). Não use caminhos de arquivo. A lista serve de conferência do tamanho: se as áreas já sugerem mais de 8 arquivos, a tarefa é XL e deve ser quebrada.
+- **Riscos e restrições**: incerteza ou limite externo que pode quebrar a tarefa (por exemplo, um limite de taxa de uma API). Omita quando não houver. Todo risco que impõe um comportamento também vira critério de aceite. Tarefas com risco registrado entram cedo na ordenação ("falhar cedo").
+- **Verificação concreta**: enumere os casos que o teste cobre (estados, bordas, erros) e cite a referência de aceite quando houver (mock aprovado, contrato, spec).
+
 **Refatorações amplas são a exceção ao fatiamento vertical.** Uma **refatoração ampla** é uma mudança mecânica única (renomear uma coluna, retipar um símbolo compartilhado) cujo **raio de explosão** se espalha pelo código todo, então uma única edição quebra milhares de pontos de chamada de uma vez e nenhuma fatia vertical consegue ficar verde. Não force isso em um tracer bullet; sequencie como **expandir–contrair**. Primeiro expanda: adicione a forma nova ao lado da antiga para que nada quebre. Depois migre os pontos de chamada em lotes dimensionados pelo raio de explosão (por pacote, por diretório), cada lote sua própria tarefa bloqueada pela expansão, mantendo o CI verde entre lotes porque a forma antiga ainda existe. Por fim contraia: apague a forma antiga quando nenhum chamador restar, em uma tarefa bloqueada por todos os lotes de migração. Quando nem os lotes ficam verdes sozinhos, mantenha a sequência mas deixe-os compartilhar uma branch de integração, bloqueando uma tarefa final de integrar-e-verificar; o verde só é prometido ali.
 
 ### 4. Questionar o usuário
@@ -49,6 +55,8 @@ Apresente a divisão proposta como lista numerada. Para cada tarefa, mostre:
 - **Título**: nome curto e descritivo
 - **Bloqueada por**: quais outras tarefas (se houver) precisam terminar antes
 - **O que entrega**: o comportamento ponta a ponta que a tarefa faz funcionar
+- **Áreas tocadas**: as camadas ou módulos que ela altera
+- **Riscos e restrições**: apenas quando houver
 
 Acrescente **pontos de verificação** (checkpoints) a cada 2 ou 3 tarefas: todos os testes passam, o build passa, o fluxo principal funciona ponta a ponta, revisão humana antes de seguir.
 
@@ -57,6 +65,7 @@ Pergunte ao usuário:
 - A granularidade parece certa? (grossa demais / fina demais)
 - As arestas de bloqueio estão corretas: cada tarefa depende só do que realmente a trava?
 - Alguma tarefa deve ser fundida ou dividida mais?
+- Os riscos e restrições estão completos, e os que impõem comportamento viraram critérios de aceite?
 
 Itere até o usuário aprovar a divisão.
 
@@ -74,6 +83,10 @@ NÃO feche nem modifique nenhuma issue pai.
 <modelo-de-tarefa-local>
 
 # <NN>: <Título da tarefa>
+
+**Origem**: a spec, issue ou conversa de onde a tarefa saiu, com a data quando houver.
+
+**Áreas tocadas**: as camadas ou módulos que a tarefa altera, no vocabulário do glossário, sem caminhos de arquivo.
 
 **O que construir:** o comportamento ponta a ponta que esta tarefa faz funcionar, do ponto de vista do usuário, não uma lista de implementação camada por camada.
 
@@ -93,7 +106,7 @@ NÃO feche nem modifique nenhuma issue pai.
 
 <modelo-de-issue>
 
-## Pai
+## Origem
 
 O título da issue pai seguido da referência dela no tracker.
 
@@ -101,10 +114,18 @@ O título da issue pai seguido da referência dela no tracker.
 
 O comportamento ponta a ponta que esta tarefa faz funcionar, do ponto de vista do usuário, não implementação camada por camada.
 
+## Áreas tocadas
+
+As camadas ou módulos que a tarefa altera, no vocabulário do glossário, sem caminhos de arquivo.
+
 ## Critérios de aceite
 
 - [ ] Critério 1
 - [ ] Critério 2
+
+## Riscos e restrições
+
+Incerteza ou limite externo que pode quebrar a tarefa. Omita esta seção se não houver. Todo risco que impõe um comportamento também aparece como critério de aceite.
 
 ## Verificação
 
