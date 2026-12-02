@@ -48,7 +48,7 @@ O `/implement` **já executa** `tdd`, `/verify` e `/code-review` (e `frontend` q
 | `/triagem` | Triagem de issues que chegam brutas (bugs e pedidos que você não criou) |
 | `/melhoria-de-arquitetura` | Oportunidades de aprofundamento de módulos, em relatório HTML |
 | `/asdlc-help` | Roteador: qual skill uso agora? |
-| `/scope` | Avalia se um pedido amplo deve virar recortes menores; pode guardar o mapa temporário |
+| `/scopes` | Quebra uma ideia inicial ampla e vaga em escopos menores para discovery; guarda o mapa temporário |
 | `/discovery-scope` | Escolhe um recorte e conduz a discovery somente para ele |
 
 ### Disciplinas

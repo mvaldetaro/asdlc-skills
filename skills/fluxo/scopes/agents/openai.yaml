@@ -1,0 +1,5 @@
+interface:
+  display_name: "Scopes"
+  short_description: "Quebre uma ideia inicial ampla em escopos para discovery."
+policy:
+  allow_implicit_invocation: false

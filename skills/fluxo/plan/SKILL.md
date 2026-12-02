@@ -7,7 +7,7 @@ origem: mattpocock/skills (to-spec) e addyosmani/agent-skills (spec-driven-devel
 
 Esta skill pega o contexto da conversa atual e o seu entendimento do código e produz uma spec. **NÃO** entreviste o usuário; apenas sintetize o que você já sabe. Se faltar entendimento, o caminho é voltar a `/discovery`.
 
-Quando o usuário passar um mapa de escopos temporário e um ID (gerado por `/scope` e escolhido em `/discovery-scope`), leia o recorte correspondente e mantenha a spec dentro de seu limite.
+Quando o usuário passar um mapa de escopos temporário e um ID (gerado por `/scopes` e escolhido em `/discovery-scope`), leia o recorte correspondente e mantenha a spec dentro de seu limite.
 
 O issue tracker e o vocabulário de labels devem ter sido informados a você (`docs/agents/issue-tracker.md`). Se não, diga ao usuário para rodar `/setup-asdlc-skills`.
 
