@@ -2,13 +2,32 @@
 
 **ASDLC** (*Agentic Software Development Life Cycle*, ciclo de vida de desenvolvimento de software com agentes): skills de agentes para um ciclo ágil e iterativo. 
 
-## Instalação interativa
+## Instalação e setup
+
+### 1. Instale as skills
 
 ```bash
 npx skills@latest add mvaldetaro/asdlc-skills
 ```
 
-Depois, uma vez por repositório, rode `/setup-asdlc-skills`. Ele pergunta o issue tracker (GitHub por padrão), as labels de triagem, onde fica a wiki e os comandos de qualidade, e grava a configuração em `docs/agents/` e em um bloco `## Skills de agentes` no seu `CLAUDE.md` ou `AGENTS.md`. Se o repositório já tem uma wiki, as convenções dela são respeitadas onde não conflitam com as do pacote (frontmatter, ADRs numerados e `LOG.md`), e qualquer migração é proposta em lote revisável por diff. Ao final, ele oferece criar o `CODING_STANDARDS.md` com `/setup-code-standards` (opcional).
+O CLI lista as skills, detecta os agentes instalados (Claude Code, Codex ou OpenCode) e pergunta onde instalar; por padrão, no projeto atual.
+
+### 2. Configure o repositório
+
+Uma vez por repositório, rode `/setup-asdlc-skills`. Ele pergunta:
+
+- o issue tracker (GitHub por padrão);
+- as labels de triagem;
+- onde fica a wiki;
+- os comandos de qualidade.
+
+E grava a configuração em `docs/agents/` e em um bloco `## Skills de agentes` no seu `CLAUDE.md` ou `AGENTS.md`. Se o repositório já tem uma wiki, as convenções dela são respeitadas onde não conflitam com as do pacote (frontmatter, ADRs numerados e `LOG.md`), e qualquer migração é proposta em lote revisável por diff.
+
+### 3. Crie os padrões de código (opcional)
+
+Ao final do passo 2, o setup oferece criar o `CODING_STANDARDS.md` com `/setup-code-standards` (também dá para rodar depois, quando quiser). A intenção não é documentar o óbvio: o arquivo guarda só os **juízos** do projeto — as regras que nenhuma verificação automática substitui, como consistência entre arquivos, "combina com o estilo ao redor" e quando abstrair. O que é mecânico (sintaxe, formatação, API proibida) não entra no documento: se o linter ou o compilador já cobrem, é redundante; se não cobrem, vira uma lista de verificações a construir (regra de linter, hook de pre-commit ou job de CI).
+
+O resultado é lido pelo agente **revisor** no `/code-review`, não pelo agente de implementação, e fica referenciado só em `docs/agents/qualidade.md`.
 
 Mais detalhes em: [INSTALLATION.md](./INSTALLATION.md)
 
