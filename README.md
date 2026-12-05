@@ -36,23 +36,23 @@ Mais detalhes em: [INSTALLATION.md](./INSTALLATION.md)
 Uma entrega (recurso novo, refatoração, correção) tem três momentos: preparação, loop de tarefas e fechamento.
 
 ```mermaid
-flowchart TD
-    subgraph prep["Preparação — uma sessão só"]
-        discovery["/discovery<br/>detalhar a entrega e o resultado esperado"] --> plan["/plan<br/>spec no tracker"] --> toTasks["/to-tasks<br/>tarefas tracer-bullet"]
+flowchart LR
+    subgraph prep["Preparação"]
+        discovery["/discovery"] --> plan["/plan"] --> toTasks["/to-tasks"]
     end
 
-    subgraph taskLoop["Loop de tarefas — uma sessão por tarefa"]
-        implement["/implement da tarefa<br/>tdd · frontend · /verify · /code-review"] --> uat["UAT<br/>verificação humana"] --> wiki["/wiki"] --> close["Fecha a issue"]
+    subgraph taskLoop["Loop de tarefas"]
+        implement["/implement"] --> uat["UAT"] --> wiki["/wiki"] --> close["Fecha a issue"]
     end
 
     subgraph closing["Fechamento"]
-        retro["/retro"] --> ship["/ship opcional<br/>PR único da entrega"]
+        retro["/retro"] --> ship["/ship (opcional)"]
     end
 
     toTasks --> implement
     close --> next{"Sobrou tarefa?"}
-    next -- "sim" --> implement
-    next -- "não, spec atendida" --> retro
+    next -- sim --> implement
+    next -- não --> retro
 ```
 
 ### Preparação — uma sessão só
