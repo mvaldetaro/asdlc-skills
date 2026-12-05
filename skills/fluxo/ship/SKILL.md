@@ -11,7 +11,7 @@ Entregar com confiança: implantar de forma segura, com monitoramento no lugar, 
 
 ## Pré-requisitos
 
-Rode ou confirme que já rodaram: `/verify` (evidência existe em `<wiki>/evidencias/`) e `/code-review` (sem achado Crítico aberto). Se não, pare e diga ao usuário. Se a mudança tem decisões difíceis de reverter ainda sem registro, sinalize `/wiki` antes do merge.
+Rode ou confirme que já rodaram: `/verify` (evidência existe em `<wiki>/evidencias/`), `/code-review` (sem achado Crítico aberto) e o `uat` (parecer humano aprovado registrado na issue de cada tarefa). Se algum faltar, pare e diga ao usuário. Se a mudança tem decisões difíceis de reverter ainda sem registro, sinalize `/wiki` antes do merge.
 
 ## 1. Definition of Done e checklist de pré-lançamento
 

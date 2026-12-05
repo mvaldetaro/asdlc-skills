@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implementa um trabalho descrito por uma spec ou por um conjunto de tarefas, em fatias verticais pequenas, e fecha com /verify e /code-review."
+description: "Implementa um trabalho descrito por uma spec ou por um conjunto de tarefas, em fatias verticais pequenas, e fecha com /verify, /code-review e o UAT."
 disable-model-invocation: true
 origem: mattpocock/skills (implement) e addyosmani/agent-skills (incremental-implementation, code-simplification), MIT. Traduzido e combinado.
 ---
@@ -11,13 +11,14 @@ Se o usuário passar uma referência de tarefa, busque-a no issue tracker e diga
 
 ## O que o /implement executa
 
-O `/implement` conduz o trabalho inteiro, em três etapas:
+O `/implement` conduz o trabalho inteiro, em quatro etapas:
 
 1. **Construir** com a skill `tdd`, uma fatia vertical por vez, nos seams combinados previamente (chame a ferramenta Skill com "tdd" sempre que possível).
 2. **Verificar** ao fim, chamando a ferramenta Skill com "verify": portões automáticos, prova na coisa real e evidência guardada na wiki.
 3. **Revisar** em seguida, chamando a ferramenta Skill com "code-review": revisão em dois eixos (Padrões e Spec) do diff da branch.
+4. **Aceitar** por último, chamando a ferramenta Skill com "uat": o roteiro do que o usuário deve conferir na entrega e o parecer dele registrado na issue.
 
-`/verify` e `/code-review` continuam disponíveis como comandos avulsos (por exemplo, para reverificar antes do `/ship` ou revisar o PR de outra pessoa); aqui o `/implement` só os chama no fim do trabalho, não a cada fatia.
+`/verify`, `/code-review` e o `uat` continuam disponíveis avulsos (por exemplo, para reverificar antes do `/ship`, revisar o PR de outra pessoa ou aceitar uma entrega antiga); aqui o `/implement` só os chama no fim do trabalho, não a cada fatia.
 
 Se o trabalho toca interface (telas, páginas, componentes), chame também a ferramenta Skill com "frontend" antes de construir.
 
@@ -37,6 +38,6 @@ Uma fatia vertical por vez: **implementar → testar → conferir → commitar �
 
 Rode o typecheck com frequência, testes de um arquivo com frequência e a suíte completa uma vez no fim (comandos em `docs/agents/qualidade.md`).
 
-Quando todas as fatias estiverem prontas, siga para as etapas 2 e 3 acima. Se a verificação ou a revisão achar problemas, corrija com o mesmo ciclo (teste que falha, correção, teste verde) e repita só a etapa que falhou.
+Quando todas as fatias estiverem prontas, siga para as etapas 2 a 4 acima. Se a verificação, a revisão ou o UAT achar problemas, corrija com o mesmo ciclo (teste que falha, correção, teste verde) e repita só a etapa que falhou.
 
 Commite o trabalho na branch atual, em commits atômicos (um commit por fatia, mensagem dizendo o que e por quê). Se uma decisão difícil de reverter e surpreendente foi tomada no caminho, avise o usuário para registrá-la com `/wiki`.

@@ -52,7 +52,7 @@ Grave a evidência em `<wiki>/evidencias/<assunto>/validacoes-AAAA-MM-DD.md` (e,
 
 Apresente uma tabela: critério de aceite → resultado (passou / falhou / não verificado) → link da evidência. Depois confira a Definition of Done item a item e diga quais itens estão cumpridos e quais não. Comente o link da evidência na issue (`gh issue comment` ou o equivalente do tracker).
 
-Termine recomendando `/code-review` se ainda não foi feito, e `/wiki` para a wiki absorver as evidências, decisões e lições.
+Termine recomendando `/code-review` se ainda não foi feito, e o UAT (aceite humano) antes do `/wiki`, que absorve as evidências, decisões e lições depois de aprovado.
 
 ## Sinais de alerta
 
