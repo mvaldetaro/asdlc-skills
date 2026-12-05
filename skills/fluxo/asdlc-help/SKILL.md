@@ -14,11 +14,12 @@ Um **fluxo** é um caminho pelas skills. A maior parte do trabalho viaja por um 
 ## O fluxo principal: da ideia à entrega
 
 ```
-/discovery → /plan → /to-tasks → /implement → /ship → /wiki → /retro
+/discovery → /plan → /to-tasks → /implement → /wiki → /retro → /ship
                                    │
                                    ├─ tdd (fatia por fatia)
                                    ├─ /verify
-                                   └─ /code-review
+                                   ├─ /code-review
+                                   └─ uat (aceite humano)
 ```
 
 1. **`/discovery`**: sabatina para afiar a ideia, deixando glossário e decisões escritos na wiki. Comece aqui sempre que trabalhar dentro de um repositório.
@@ -26,10 +27,10 @@ Um **fluxo** é um caminho pelas skills. A maior parte do trabalho viaja por um 
 3. **Ramo: é uma construção de várias sessões?**
    - **Sim** → **`/plan`** (transforma a conversa em spec) e depois **`/to-tasks`** (quebra em tarefas tracer-bullet com arestas de bloqueio, como issues). Trabalhe cada tarefa com **`/implement`**, limpando o contexto entre elas.
    - **Não** → **`/implement`** direto, na mesma janela de contexto.
-4. **`/implement`** constrói com **`tdd`**, uma fatia vertical por vez, e fecha chamando **`/verify`** (prova na coisa real, evidência na wiki) e **`/code-review`** (dois eixos: Padrões e Spec). Os dois também existem como comandos avulsos.
-5. **`/ship`**: Definition of Done, rollout, rollback e o corpo do PR.
-6. **`/wiki`**: a wiki absorve decisões e evidências.
-7. **`/retro`**: fecha o ciclo. Olha para trás e sugere melhorias no ambiente do agente (orientação, verificações automáticas, padrões de código, ferramentas).
+4. **`/implement`** constrói com **`tdd`**, uma fatia vertical por vez, e fecha chamando **`/verify`** (prova na coisa real, evidência na wiki), **`/code-review`** (dois eixos: Padrões e Spec) e **`uat`** (roteiro de aceitação humana, parecer registrado na issue). Os três também existem avulsos.
+5. **`/wiki`**: com o UAT aprovado, a wiki absorve as decisões e evidências de cada tarefa, e a issue fecha.
+6. **`/retro`**: olha para trás e sugere melhorias no ambiente do agente (orientação, verificações automáticas, padrões de código, ferramentas).
+7. **`/ship`**: fecha a entrega com Definition of Done, rollout, rollback e o corpo do PR.
 
 ### Higiene de contexto
 

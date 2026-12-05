@@ -65,8 +65,8 @@ flowchart LR
 
 Para cada tarefa gerada pelo `/to-tasks`, até a spec estar atendida:
 
-1. **`/implement <número da tarefa>`** — em uma **sessão nova** por tarefa. Ele constrói por fatias verticais e já fecha com o seu próprio ciclo: `tdd` (uma fatia por vez), `frontend` (quando o trabalho toca interface), `/verify` (prova na coisa real) e `/code-review` (Padrões e Spec, em paralelo).
-2. **UAT** — verificação humana: você confere a entrega antes de registrar.
+1. **`/implement <número da tarefa>`** — em uma **sessão nova** por tarefa. Ele constrói por fatias verticais e já fecha com o seu próprio ciclo: `tdd` (uma fatia por vez), `frontend` (quando o trabalho toca interface), `/verify` (prova na coisa real), `/code-review` (Padrões e Spec, em paralelo) e o `uat` (aceite humano).
+2. **UAT** — verificação humana com a skill `uat`: você confere a entrega pelo roteiro de aceitação e registra o parecer antes de fechar.
 3. **`/wiki`** — com o UAT aprovado, absorve o que a tarefa gerou (decisão, evidência, plano encerrado).
 4. **Fecha a issue** — você mesmo, ou o agente se você pedir. Depois, a próxima tarefa.
 
@@ -113,6 +113,7 @@ Acionadas por você ou pelo próprio agente; as skills de fluxo as chamam quando
 | `modelagem-de-dominio` | Afina o vocabulário do domínio, escreve `GLOSSARY.md` e ADRs |
 | `tdd` | Ciclo vermelho → verde nos seams combinados |
 | `frontend` | Interfaces acessíveis, responsivas e fiéis ao design system |
+| `uat` | UAT: roteiro do que o usuário deve conferir na entrega e parecer registrado na issue |
 | `prototipo` | Protótipo descartável de lógica (HTML) ou de UI (variantes) |
 | `diagnostico-de-bugs` | Laço de feedback apertado antes de qualquer hipótese |
 | `design-de-modulos` | Vocabulário de módulo profundo, seam, adaptador |
