@@ -33,16 +33,49 @@ Mais detalhes em: [INSTALLATION.md](./INSTALLATION.md)
 
 ## Fluxo
 
-```
-/discovery → /plan → /to-tasks → /implement → /ship → /wiki → /retro
-                                    │
-                                    ├─ tdd          (uma fatia vertical por vez)
-                                    ├─ frontend     (quando o trabalho toca interface)
-                                    ├─ /verify      (prova na coisa real, evidência na wiki)
-                                    └─ /code-review (Padrões e Spec, em paralelo)
+Uma entrega (recurso novo, refatoração, correção) tem três momentos: preparação, loop de tarefas e fechamento.
+
+```mermaid
+flowchart TD
+    subgraph prep["Preparação — uma sessão só"]
+        discovery["/discovery<br/>detalhar a entrega e o resultado esperado"] --> plan["/plan<br/>spec no tracker"] --> toTasks["/to-tasks<br/>tarefas tracer-bullet"]
+    end
+
+    subgraph taskLoop["Loop de tarefas — uma sessão por tarefa"]
+        implement["/implement da tarefa<br/>tdd · frontend · /verify · /code-review"] --> uat["UAT<br/>verificação humana"] --> wiki["/wiki"] --> close["Fecha a issue"]
+    end
+
+    subgraph closing["Fechamento"]
+        retro["/retro"] --> ship["/ship opcional<br/>PR único da entrega"]
+    end
+
+    toTasks --> implement
+    close --> next{"Sobrou tarefa?"}
+    next -- "sim" --> implement
+    next -- "não, spec atendida" --> retro
 ```
 
-O `/implement` **já executa** `tdd`, `/verify` e `/code-review` (e `frontend` quando há UI): constrói por fatias e, ao fim, verifica e revisa. `/verify` e `/code-review` continuam disponíveis como comandos avulsos (reverificar antes do `/ship`, revisar o PR de outra pessoa). O `/retro` fecha o ciclo, e a dúvida "qual skill uso agora?" é do `/asdlc-help`.
+### Preparação — uma sessão só
+
+1. **`/discovery`** — você explica com o máximo de detalhe o que deve ser feito e qual é a entrega esperada; a sabatina afia o plano e já escreve glossário e decisões.
+2. **`/plan`** — na mesma sessão, sintetiza a conversa em uma spec e a publica no tracker (issue do GitHub ou artefato local).
+3. **`/to-tasks`** — ainda na mesma sessão, quebra a spec em tarefas tracer-bullet com bloqueios, como issues do GitHub, prontas para o `/implement`.
+
+### Loop de tarefas — uma sessão por tarefa
+
+Para cada tarefa gerada pelo `/to-tasks`, até a spec estar atendida:
+
+1. **`/implement <número da tarefa>`** — em uma **sessão nova** por tarefa. Ele constrói por fatias verticais e já fecha com o seu próprio ciclo: `tdd` (uma fatia por vez), `frontend` (quando o trabalho toca interface), `/verify` (prova na coisa real) e `/code-review` (Padrões e Spec, em paralelo).
+2. **UAT** — verificação humana: você confere a entrega antes de registrar.
+3. **`/wiki`** — com o UAT aprovado, absorve o que a tarefa gerou (decisão, evidência, plano encerrado).
+4. **Fecha a issue** — você mesmo, ou o agente se você pedir. Depois, a próxima tarefa.
+
+### Fechamento
+
+1. **`/retro`** — com todas as tarefas concluídas e a spec atendida, retrospectiva para melhorar o ambiente do agente (orientação, verificações automáticas, padrões de código).
+2. **`/ship`** (opcional) — por fim, se o ambiente estiver configurado: Definition of Done, rollout, rollback e o corpo do PR único da entrega.
+
+`/verify` e `/code-review` continuam disponíveis como comandos avulsos (reverificar antes de entregar, revisar o PR de outra pessoa). A dúvida "qual skill uso agora?" é do `/asdlc-help`.
 
 ### Skills de fluxo
 
@@ -130,7 +163,7 @@ Para ler, comece sempre pelo `README.md` da wiki (índice), depois o `GLOSSARY.m
 | Checar a saúde: contradições, páginas órfãs, frontmatter, segredos | `/wiki lint` |
 | Registrar um pedido rejeitado | `/triagem` (grava em `decisoes/fora-de-escopo/`) |
 
-Rotina sugerida: rode `/wiki` depois de cada `/ship` e `/wiki lint` ao fim de cada feature. Cada operação acrescenta uma entrada ao `LOG.md` (`## [AAAA-MM-DD] ingest | título`) e atualiza o índice. As mudanças na wiki devem ir em commit separado (`docs: ...`), revisável por diff. `evidencias/` nunca é editada.
+Rotina sugerida: rode `/wiki` após o UAT de cada tarefa e `/wiki lint` ao fim de cada feature. Cada operação acrescenta uma entrada ao `LOG.md` (`## [AAAA-MM-DD] ingest | título`) e atualiza o índice. As mudanças na wiki devem ir em commit separado (`docs: ...`), revisável por diff. `evidencias/` nunca é editada.
 
 ## Labels de triagem
 
