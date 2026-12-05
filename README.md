@@ -46,7 +46,7 @@ flowchart LR
     end
 
     subgraph closing["Fechamento"]
-        retro["/retro"] --> ship["/ship (opcional)"]
+        retro["/retro"] --> ship["/ship"]
     end
 
     toTasks --> implement
@@ -73,7 +73,7 @@ Para cada tarefa gerada pelo `/to-tasks`, até a spec estar atendida:
 ### Fechamento
 
 1. **`/retro`** — com todas as tarefas concluídas e a spec atendida, retrospectiva para melhorar o ambiente do agente (orientação, verificações automáticas, padrões de código).
-2. **`/ship`** (opcional) — por fim, se o ambiente estiver configurado: Definition of Done, rollout, rollback e o corpo do PR único da entrega.
+2. **`/ship`** — por fim, se o ambiente estiver configurado: Definition of Done, rollout, rollback e o corpo do PR único da entrega.
 
 `/verify` e `/code-review` continuam disponíveis como comandos avulsos (reverificar antes de entregar, revisar o PR de outra pessoa). A dúvida "qual skill uso agora?" é do `/asdlc-help`.
 
