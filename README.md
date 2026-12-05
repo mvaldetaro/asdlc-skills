@@ -128,7 +128,11 @@ Regra herdada do Matt: uma skill que só o usuário invoca pode chamar skills de
 
 ## Sobre traduções das referências e termos técnicos
 
-Termos técnicos consagrados foram mantidos de propósito: **seam** (ponto onde o comportamento pode ser trocado ou testado, de Michael Feathers), **tracer bullet** (abordagem que consiste em construir uma fatia fina e funcional, de ponta a ponta do sistema, logo no início, popularizada em O Programador Pragmático) e **ADR** (*Architecture Decision Record*, registro de decisão de arquitetura: um documento curto que diz o que foi decidido e por quê, numerado em `decisoes/`).
+Termos técnicos consagrados foram mantidos de propósito:
+
+- **seam** — ponto onde o comportamento pode ser trocado ou testado, de Michael Feathers.
+- **tracer bullet** — abordagem que consiste em construir uma fatia fina e funcional, de ponta a ponta do sistema, logo no início, popularizada em O Programador Pragmático.
+- **ADR** (*Architecture Decision Record*, registro de decisão de arquitetura) — documento curto que diz o que foi decidido e por quê, numerado em `decisoes/`.
 
 ## A wiki
 
