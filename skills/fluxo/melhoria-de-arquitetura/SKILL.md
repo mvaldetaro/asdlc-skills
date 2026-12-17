@@ -37,7 +37,7 @@ Aplique o **teste da exclusão** a tudo que você suspeitar ser raso: apagar con
 
 ### 2. Apresentar os candidatos como relatório HTML
 
-Escreva um arquivo HTML autocontido no diretório temporário do sistema operacional, para que nada vá parar no repositório. Resolva o diretório temporário a partir de `$TMPDIR`, com `/tmp` como alternativa (ou `%TEMP%` no Windows), e grave em `<tmpdir>/revisao-de-arquitetura-<timestamp>.html` para cada execução gerar um arquivo novo. Abra-o para o usuário (`xdg-open <caminho>` no Linux, `open <caminho>` no macOS, `start <caminho>` no Windows) e informe o caminho absoluto.
+Escreva um arquivo HTML autocontido no diretório temporário do usuário, para que nada vá parar no repositório. Resolva o diretório temporário (Linux: `$XDG_RUNTIME_DIR`, senão `$TMPDIR`, senão `/tmp`; macOS: `$TMPDIR`; Windows: `%TEMP%`), e grave em `<tmpdir>/revisao-de-arquitetura-<timestamp>.html` para cada execução gerar um arquivo novo. Abra-o para o usuário (`xdg-open <caminho>` no Linux, `open <caminho>` no macOS, `start <caminho>` no Windows) e informe o caminho absoluto.
 
 O relatório usa **Tailwind via CDN** para layout e estilo e **Mermaid via CDN** para diagramas, onde um grafo/fluxo/sequência comunica a estrutura de forma confiável. Misture Mermaid com visuais feitos à mão em CSS/SVG: use Mermaid quando as relações têm forma de grafo (grafos de chamadas, dependências, sequências) e divs/SVG feitos à mão quando quiser algo mais editorial (diagramas de massa, cortes transversais, animações de colapso). Cada candidato recebe uma **visualização antes/depois**. Seja visual.
 

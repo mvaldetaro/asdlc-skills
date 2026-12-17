@@ -58,7 +58,7 @@ O layout padrão (o padrão LLM-wiki: o LLM mantém as páginas, o humano revisa
 ├── GLOSSARY.md      # linguagem ubíqua do projeto
 ├── decisoes/        # ADRs numerados: por que decidimos
 ├── dominios/        # contratos e modelo por assunto/contexto (DDD)
-├── evidencias/      # provas datadas e fontes brutas: nunca editadas
+├── evidencias/      # provas datadas: nunca editadas
 └── operacao/        # guias, runbooks, ambiente, lições aprendidas
 ```
 

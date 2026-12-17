@@ -231,7 +231,7 @@ O [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) p
 
 Onde ajuda:
 
-- `/verify`: a prova na coisa real para interface, com capturas de tela, console e rede como evidência em `evidencias/`.
+- `/verify`: a prova na coisa real para interface, com console, rede e — quando a mudança é visual — o par antes/depois curado como evidência em `evidencias/`; as demais capturas ficam no diretório temporário do usuário.
 - `frontend`: percorrer a página, conferir os breakpoints (320, 768, 1024 e 1440 px) e auditar acessibilidade.
 - `diagnostico-de-bugs`: montar o laço de feedback de um bug de UI (reproduzir, capturar o erro, repetir).
 - `/ship`: checar desempenho antes da entrega.

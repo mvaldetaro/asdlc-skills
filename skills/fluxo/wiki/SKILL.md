@@ -49,7 +49,7 @@ Prefira uma fonte por vez e fique envolvido com o usuário: apresente o que extr
    - um **plano ou TODO encerrado** com seus anexos (veja "Retirada de fontes" abaixo)
    - a conversa atual
 
-   Se a fonte é material bruto ainda não versionado (saída de comando, captura, log, benchmark), salve-o em `<wiki>/evidencias/` com data (segredos ocultos com `<REDACTED>`).
+   Se a fonte é material bruto de texto ainda não versionado (saída de comando, log, benchmark), salve-o em `<wiki>/evidencias/` com data (segredos ocultos com `<REDACTED>`). Imagem só entra na wiki como par antes/depois curado de mudança visual, como no `/verify`; as demais capturas ficam no diretório temporário do usuário.
 3. **Converse sobre os pontos principais** com o usuário antes de escrever.
 4. **Decida quais páginas a fonte toca.** Uma fonte pode tocar de 5 a 15 páginas. Atualize páginas existentes em vez de criar duplicatas.
    - **`decisoes/`**: só quando as três condições de `modelagem-de-dominio` valem (difícil de reverter, surpreendente sem contexto, resultado de um trade-off real). Siga o formato de ADR numerado daquela skill. Decisão revista: ADR novo, que substitui o antigo; o antigo é marcado como substituído, nunca reescrito.

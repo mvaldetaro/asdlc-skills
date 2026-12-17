@@ -35,7 +35,7 @@ Transforme cada critério em uma linha do roteiro, na linguagem do usuário — 
 - **O que esperar**: o resultado observável ao fim do passo.
 - **Parecer**: fica vazio até o passo 3.
 
-Cubra: cada critério de aceite; cada risco que impôs comportamento; o caminho feliz e, quando fizer sentido para o usuário, um caso de erro e um de borda; e o que mudou visualmente (a captura do `/verify` serve de referência). Ordene pelo fluxo que o usuário percorre, não pela ordem da spec. Um item cuja prova o `/verify` já gravou entra como "já provado — conferir só o resultado", com o link da evidência: o roteiro cobre o que falta o humano ver.
+Cubra: cada critério de aceite; cada risco que impôs comportamento; o caminho feliz e, quando fizer sentido para o usuário, um caso de erro e um de borda; e o que mudou visualmente (o par antes/depois curado do `/verify` serve de referência). Ordene pelo fluxo que o usuário percorre, não pela ordem da spec. Um item cuja prova o `/verify` já gravou entra como "já provado — conferir só o resultado", com o link da evidência: o roteiro cobre o que falta o humano ver.
 
 **Pronto quando:** todo critério de aceite virou ao menos uma linha e todo "como verificar" é executável sem esforço extra.
 

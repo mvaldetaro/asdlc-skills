@@ -29,7 +29,7 @@ Um teste que você mesmo acabou de escrever e nunca viu falhar não conta como p
 
 Para **cada critério de aceite**, exercite o sistema em execução, pelo mesmo caminho que um usuário ou chamador real usaria, sem mocks onde der para evitar:
 
-- **UI**: suba o app e use um navegador (Playwright, Chrome DevTools MCP ou equivalente); verifique DOM, console e rede; tire capturas de tela (a melhor evidência para mudança visual) e percorra a página só pelo teclado. Confira a lista de verificação da skill `frontend` (estados, responsivo, acessibilidade) e, se o projeto permitir, rode uma auditoria de acessibilidade.
+- **UI**: suba o app e use um navegador (Playwright, Chrome DevTools MCP ou equivalente); verifique DOM, console e rede; tire capturas de tela (a melhor evidência para mudança visual; onde elas ficam, veja o passo 4) e percorra a página só pelo teclado. Confira a lista de verificação da skill `frontend` (estados, responsivo, acessibilidade) e, se o projeto permitir, rode uma auditoria de acessibilidade.
 - **API**: chame o servidor em execução (curl ou script) e confira status, corpo e efeitos observáveis pela própria interface.
 - **CLI ou job**: rode o comando com entrada realista e compare a saída com o esperado.
 - **Dado ou migração**: rode em uma cópia ou ambiente descartável e confira contagens e invariantes antes e depois.
@@ -38,12 +38,22 @@ Cubra também um caso de erro e um caso de borda por critério, não só o camin
 
 ### 4. Guardar a evidência
 
-Grave a evidência em `<wiki>/evidencias/<assunto>/validacoes-AAAA-MM-DD.md` (e, se houver artefatos volumosos, uma pasta `AAAA-MM-DD-<slug>/` ao lado), com frontmatter (`tipo: evidencia`, `fontes`, `verificacao`) e no corpo:
+A evidência duradoura é **texto** mais, quando a mudança é visual, **um par antes/depois curado**. As outras capturas e os artefatos volumosos (HAR, vídeos, traces) são material de trabalho: ficam no diretório temporário do usuário e somem quando o sistema limpa o temporário — o que tiver de durar não pode depender deles.
+
+**Diretório temporário do usuário** (nunca o repositório; informe sempre o caminho absoluto):
+
+- Linux: `$XDG_RUNTIME_DIR`, senão `$TMPDIR`, senão `/tmp`
+- macOS: `$TMPDIR` (ex.: `/var/folders/<xx>/<hash>/T/`)
+- Windows: `%TEMP%` (ex.: `C:\Users\<usuário>\AppData\Local\Temp`)
+
+Grave em `<tmpdir>/verify-<assunto>-AAAA-MM-DD/`. Para cada mudança visual, recorte a captura ao que mudou e copie só o par antes/depois para a evidência — conferindo antes que nenhum segredo ou dado pessoal aparece, porque pixel não aceita `<REDACTED>`. Do que ficou no temporário, registre o caminho absoluto para quem quiser conferir enquanto ele existir.
+
+Grave a evidência em `<wiki>/evidencias/<assunto>/validacoes-AAAA-MM-DD.md` (e, se houver mais de um par antes/depois, uma pasta `AAAA-MM-DD-<slug>/` ao lado), com frontmatter (`tipo: evidencia`, `fontes`, `verificacao`) e no corpo:
 
 - o que foi verificado e como (comandos exatos), em que ambiente e commit
 - o resultado por critério de aceite
 - o que ficou **não verificado**, com o motivo
-- os artefatos brutos: saídas de comandos, capturas de tela, respostas HTTP, logs (segredos ocultos)
+- os artefatos brutos de texto: saídas de comandos, respostas HTTP, logs (segredos ocultos com `<REDACTED>`)
 - não nomear pastas com palavras que façam parte da estrutura da wiki, por exemplo "operacoes", pois já existe /operacoes/
 
 `<wiki>/evidencias/` é a camada de provas datadas da wiki: crie arquivos novos; nunca edite nem apague os antigos. Uma verificação nova é um arquivo novo. Isso mantém cada prova fiel à versão que ela descreve.
@@ -58,5 +68,6 @@ Termine recomendando `/code-review` se ainda não foi feito, e o UAT (aceite hum
 
 - "Está pronto, só não rodei ainda."
 - "Os testes passam" usado como sinônimo de funciona, sem rodar o sistema.
-- Evidência descrita em prosa sem comando, saída ou captura.
+- Evidência descrita em prosa sem comando, saída ou, em mudança visual, par antes/depois.
+- Captura crua parando em `<wiki>/evidencias/`: imagem na wiki só como par antes/depois curado; o resto vive no diretório temporário.
 - Um critério de aceite sem prova e sem a marca "não verificado".

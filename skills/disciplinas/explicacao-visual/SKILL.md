@@ -116,7 +116,7 @@ function expandirSkill(comando: string): string {
 }
 ```
 
-- Para uma UI visual, layout, comparação de estados ou conceito denso demais para Mermaid, escreva um único arquivo HTML focado — um diagrama, um infográfico ou uma apresentação curta de slides, o que servir melhor ao ponto. Combine com as cores, tipografia, espaçamento e componentes do produto; use rótulos e dados reais; suporte desktop e mobile. Grave no diretório temporário do sistema (`$TMPDIR`, com `/tmp/opencode` como alternativa, ou `%TEMP%` no Windows) em `<tmpdir>/explicacao-visual-<descricao>.html` para não sujar o repositório, e abra-o para o usuário (`xdg-open` no Linux, `open` no macOS, `start` no Windows), informando o caminho absoluto.
+- Para uma UI visual, layout, comparação de estados ou conceito denso demais para Mermaid, escreva um único arquivo HTML focado — um diagrama, um infográfico ou uma apresentação curta de slides, o que servir melhor ao ponto. Combine com as cores, tipografia, espaçamento e componentes do produto; use rótulos e dados reais; suporte desktop e mobile. Grave no diretório temporário do usuário (Linux: `$XDG_RUNTIME_DIR`, senão `$TMPDIR`, senão `/tmp`; macOS: `$TMPDIR`; Windows: `%TEMP%`) em `<tmpdir>/explicacao-visual-<descricao>.html` para não sujar o repositório, e abra-o para o usuário (`xdg-open` no Linux, `open` no macOS, `start` no Windows), informando o caminho absoluto.
 
 ### Orientações
 

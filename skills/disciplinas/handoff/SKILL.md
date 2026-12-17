@@ -6,7 +6,7 @@ disable-model-invocation: true
 origem: mattpocock/skills (handoff), MIT. Traduzido.
 ---
 
-Escreva um documento de passagem de contexto resumindo a conversa atual para que um agente novo continue o trabalho. Salve no diretório temporário do sistema operacional do usuário (`$TMPDIR`, senão `/tmp`; `%TEMP%` no Windows), não no espaço de trabalho atual.
+Escreva um documento de passagem de contexto resumindo a conversa atual para que um agente novo continue o trabalho. Salve no diretório temporário do usuário (Linux: `$XDG_RUNTIME_DIR`, senão `$TMPDIR`, senão `/tmp`; macOS: `$TMPDIR`; Windows: `%TEMP%`), não no espaço de trabalho atual, e informe o caminho absoluto.
 
 Inclua no documento uma seção de "skills sugeridas", nomeando para quais skills o próximo agente deve chamar a ferramenta Skill.
 

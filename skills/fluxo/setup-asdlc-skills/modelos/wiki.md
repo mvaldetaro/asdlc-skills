@@ -23,7 +23,7 @@ Se algum desses arquivos não existir, **prossiga em silêncio**. Não sinalize 
 ├── GLOSSARY.md      # linguagem ubíqua
 ├── decisoes/        # ADRs numerados: por que decidimos (inclui decisoes/fora-de-escopo/)
 ├── dominios/        # contratos e modelo por assunto/contexto
-├── evidencias/      # provas datadas e fontes brutas: leia e cite, nunca edite
+├── evidencias/      # provas datadas: leia e cite, nunca edite
 └── operacao/        # guias, runbooks, ambiente, lições aprendidas
 ```
 
@@ -34,7 +34,7 @@ Preencha o que a exploração achou; os padrões abaixo valem quando a wiki é n
 - **Idioma**: português do Brasil
 - **Frontmatter** em toda página: `titulo`, `tipo`, `status`, `atualizado`, `fontes`, `verificacao` (o que foi conferido e o que não foi)
 - **ADRs numerados**: `decisoes/0001-slug.md`; demais páginas por assunto, em kebab-case
-- **Evidências**: arquivos datados (`<assunto>/<tipo>-AAAA-MM-DD.md`), descrevem a versão de origem
+- **Evidências**: arquivos datados (`<assunto>/<tipo>-AAAA-MM-DD.md`), descrevem a versão de origem; texto, mais o par antes/depois quando a prova é visual — as demais capturas ficam no diretório temporário do usuário
 - **Log**: `## [AAAA-MM-DD] operação | título`, só o que aconteceu e quando (ingest, consulta, lint). O commit de onde recuperar uma fonte retirada vai no `fontes` da página que a absorveu, não no log
 - **Referência de código**: link relativo para o arquivo quando estável
 

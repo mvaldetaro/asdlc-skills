@@ -1,6 +1,6 @@
 # Formato do relatório HTML
 
-A revisão arquitetural é renderizada como um único arquivo HTML autocontido no diretório temporário do sistema operacional. Tailwind e Mermaid vêm de CDNs. O Mermaid cuida bem dos diagramas em forma de grafo; divs feitas à mão e SVG embutido cuidam dos visuais mais editoriais (diagramas de massa, cortes transversais). Misture os dois: não dependa do Mermaid para tudo, ou tudo vai parecer genérico.
+A revisão arquitetural é renderizada como um único arquivo HTML autocontido no diretório temporário do usuário. Tailwind e Mermaid vêm de CDNs. O Mermaid cuida bem dos diagramas em forma de grafo; divs feitas à mão e SVG embutido cuidam dos visuais mais editoriais (diagramas de massa, cortes transversais). Misture os dois: não dependa do Mermaid para tudo, ou tudo vai parecer genérico.
 
 ## Esqueleto
 

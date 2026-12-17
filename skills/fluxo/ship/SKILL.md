@@ -88,7 +88,7 @@ sequenceDiagram
 
 Para entender uma mudança especialmente densa antes da revisão, o humano pode usar `/explicacao-visual`; o PR ainda precisa conter uma visão curta, renderizável no GitHub.
 
-**Evidência**: prova concreta de que a mudança funciona, em antes e depois. Capturas de tela são a melhor para mudança visual; evidência de execução (saída de testes, console) é a seguinte: mostre o teste exato que agora falha e passa.
+**Evidência**: prova concreta de que a mudança funciona, em antes e depois. Para mudança visual, o par antes/depois curado do `/verify` é a melhor; evidência de execução (saída de testes, console) é a seguinte: mostre o teste exato que agora falha e passa.
 
 **Perigo de merge**: diga se é porta de mão única ou de mão dupla. Dá para voltar por portas de mão dupla, não pelas de mão única. Ações destrutivas ou decisões difíceis de reverter são portas de mão única. O raio de explosão é o impacto potencial: quebra para consumidores, deslocamento de layout, responsividade móvel etc.
 
