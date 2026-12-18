@@ -29,6 +29,16 @@ Ao final do passo 2, o setup oferece criar o `CODING_STANDARDS.md` com `/setup-c
 
 O resultado é lido pelo agente **revisor** no `/code-review`, não pelo agente de implementação, e fica referenciado só em `docs/agents/qualidade.md`.
 
+### Atualização
+
+Quando quiser trazer as skills para a última versão do pacote:
+
+```bash
+npx skills update -p
+```
+
+Rode na raiz do repositório onde as skills foram instaladas: com `-p` (`--project`), o CLI atualiza só as skills do projeto (use `-g` para as globais). Ele mexe apenas nos diretórios dos agentes; a configuração gerada pelo `/setup-asdlc-skills` em `docs/agents/` não é tocada. Depois, revise o diff e reinicie o agente, se ele não listar as skills atualizadas.
+
 Mais detalhes em: [INSTALLATION.md](./INSTALLATION.md)
 
 ## Fluxo
